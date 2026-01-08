@@ -1,0 +1,301 @@
+
+
+/* Playfair Display - Pour les titres */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+/* Inter - Pour le corps de texte */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ============================================ */
+
+:root {
+  /* ========== PALETTE DE COULEURS ========== */
+
+  /* Couleurs principales */
+  --color-dark: #0E0E0E;           /* Noir profond (fond principal) */
+  --color-blue-deep: #102A43;      /* Bleu pétrole */
+  --color-green-deep: #1F3D2B;     /* Vert profond */
+  --color-gold: #C9A24D;           /* Or narratif (accent unique) */
+  --color-light: #F5F4EF;          /* Blanc cassé (texte) */
+
+  /* Variations pour compatibilité avec l'existant */
+  --color-sand: #C9A24D;           /* Alias de gold */
+  --color-sand-light: #D4B166;     /* Gold légèrement éclairci */
+  --color-sand-dark: #B8903D;      /* Gold légèrement assombri */
+  --color-beige: #1A1A1A;          /* Fond secondaire sombre */
+  --color-red: #C9A24D;            /* Remplacé par gold pour cohérence */
+  --color-green: #1F3D2B;          /* Vert profond */
+  --color-blue: #102A43;           /* Bleu pétrole */
+
+  /* Overlays et transparences */
+  --overlay-dark: rgba(14, 14, 14, 0.85);
+  --overlay-blue: rgba(16, 42, 67, 0.7);
+  --overlay-green: rgba(31, 61, 43, 0.7);
+  --overlay-gold: rgba(201, 162, 77, 0.15);
+
+  /* ========== TYPOGRAPHIES ========== */
+
+  /* Titres - Serif élégante */
+  --font-heading: 'Playfair Display', 'Cormorant', Georgia, serif;
+
+  /* Texte & UI - Sans-serif moderne */
+  --font-body: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Tailles de police */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 2rem;        /* 32px */
+  --font-size-4xl: 2.5rem;      /* 40px */
+  --font-size-5xl: 3rem;        /* 48px */
+  --font-size-6xl: 4rem;        /* 64px */
+
+  /* Line heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+  --line-height-loose: 2;
+
+  /* Letter spacing */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-wider: 0.1em;
+
+  /* ========== ESPACEMENTS ========== */
+
+  /* Respiration visuelle généreuse */
+  --spacing-xs: 0.5rem;     /* 8px */
+  --spacing-sm: 1rem;       /* 16px */
+  --spacing-md: 1.5rem;     /* 24px */
+  --spacing-lg: 2rem;       /* 32px */
+  --spacing-xl: 3rem;       /* 48px */
+  --spacing-2xl: 4rem;      /* 64px */
+  --spacing-3xl: 6rem;      /* 96px */
+  --spacing-4xl: 8rem;      /* 128px */
+
+  /* ========== LAYOUT ========== */
+
+  --header-height: 80px;
+  --max-width: 1400px;
+  --content-width: 900px;    /* Pour texte narratif */
+  --section-padding: var(--spacing-3xl);
+
+  /* ========== BORDURES ========== */
+
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-xl: 16px;
+
+  --border-width-thin: 1px;
+  --border-width-normal: 2px;
+
+  --border-color: rgba(201, 162, 77, 0.2);    /* Or fin */
+  --border-color-hover: rgba(201, 162, 77, 0.5);
+
+  /* ========== OMBRES ========== */
+
+  /* Subtiles et douces */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
+
+  /* Glow doré subtil */
+  --glow-gold: 0 0 20px rgba(201, 162, 77, 0.3);
+  --glow-gold-hover: 0 0 30px rgba(201, 162, 77, 0.5);
+
+  /* ========== TRANSITIONS ========== */
+
+  /* Très fluides */
+  --transition-fast: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 600ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Easing personnalisé */
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.0, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+  /* ========== Z-INDEX ========== */
+
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+/* ========== STYLES GLOBAUX ========== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: var(--color-light);
+  background: var(--color-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Titres avec Serif */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--color-light);
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+  font-weight: 700;
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: var(--font-size-3xl);
+  font-weight: 600;
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+  font-weight: 500;
+}
+
+/* Conteneur principal */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* Section avec respiration */
+.section {
+  padding: var(--section-padding) 0;
+}
+
+/* Séparateur doré */
+.divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold),
+    transparent
+  );
+  margin: var(--spacing-2xl) 0;
+}
+
+/* Overlay sombre pour hero */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-dark);
+}
+
+/* Carte UI flottante */
+.card {
+  background: rgba(14, 14, 14, 0.8);
+  backdrop-filter: blur(10px);
+  border: var(--border-width-thin) solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  transition: all var(--transition-normal);
+}
+
+.card:hover {
+  border-color: var(--border-color-hover);
+  box-shadow: var(--glow-gold);
+  transform: translateY(-4px);
+}
+
+/* Bouton or */
+.btn-primary {
+  display: inline-block;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: var(--color-gold);
+  color: var(--color-dark);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  text-decoration: none;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.btn-primary:hover {
+  background: var(--color-sand-light);
+  box-shadow: var(--glow-gold-hover);
+  transform: translateY(-2px);
+}
+
+/* Animations subtiles */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn var(--transition-slow) var(--ease-out);
+}
+
+/* Scrollbar stylée */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sand-light);
+}
+
+/* Sélection de texte */
+::selection {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+::-moz-selection {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
